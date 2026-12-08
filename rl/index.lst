@@ -45,6 +45,7 @@ cece37288ab2f6fbdd54ecbd19fb7e00|408476|data/dlcache/csprogs.dat.408476.61283
 347ef6636d4fec57418302a364546efd|1747779|data/dlcache/zzz-rexdlc_survival_pack3.pk3
 089bb1b1461061086497ef10b9285b85|2355241|data/dlcache/zzz-rexdlc_xonhagar.pk3
 226720ac81128b3db755d30f716efb83|2089366|data/dlcache/zzz-rexdlc_xonnex.pk3
+d60a275f3129fc9b237ed74b29886ad1|5690410|data/dlcache/zzz-rexdlc_rexsp_v2.pk3
 33fda392003cac46d3161ab8f62d06cd|105086|data/dlcache/zzz-rexdlc_n23gl.pk3
 f7569039ba77700bc27142b8f4dd40e9|430414|data/dlcache/zzz-rexdlc_rspear.pk3
 d3d542638326722d8a9fe4a7c8670425|2161666|data/dlcache/zzz-rexdlc_zapper_v2.pk3
@@ -71,7 +72,6 @@ e649fdf6b2d7d7294c9e48449769c80b|1247478|data/dlcache/zzz-rexdlc_simpleitems.pk3
 63e08a8e85b5e004be55bd453006c91f|2986235|data/dlcache/zzz-rexdlc_player-rexus.pk3
 949916e7865bfe20e70b5a0f80c3e66b|2092512|data/dlcache/zzz-rexdlc_music_intro.pk3
 1de31eee99cd88b00c38b5dd9d9121f9|2299078|data/dlcache/zzz-rexdlc_qanrl.pk3
-2fdcbcc7d383ba1e549915b99d501bc6|3564897|data/dlcache/zzz-rexdlc_rexsp.pk3
 4f74ce1bd98b4c164e6025813cf6dfab|794914|data/dlcache/zzz-rexdlc_shootingrange.pk3
 b3a230534ac0ab85f75d1b77d77ff2c5|141344|data/dlcache/zzz-rexdlc_n23uzi.pk3
 777805569cb8daccfb19a1675655726c|1815147|data/dlcache/zzz-rexdlc_xongl.pk3
@@ -91,7 +91,7 @@ da60160e9d20ee76cc5456e4ebae7766|70728058|data/rexuiz-base-textures.pk3
 08e85615417fa03999fd0864a70aaa6c|35628217|data/rexuiz-base-maps.pk3
 3a3549730cc272c9cb65ba3dddefa3ff|63419947|data/rexuiz-base-models.pk3
 d897d54b4faf1deb2e66366e393943a4|1583|data/rexuiz-warpzone.pk3
-f6e0e7da4330ea36faae059ee5a0bfa5|1141438|data/rexuiz.pk3
+3942033f4cddfbd5bd03be50baa441fa|1141707|data/rexuiz.pk3
 701fbd19e1e21c7ed16813bd873ddd80|28724|data/common-spog.pk3
 4ed9f4c17f396a22368e5d46d9fffd8f|55935664|data/rexuiz-base-textures-extra.pk3
 5d6b5b65cc421db49b6a7979ff032a25|83389148|data/rexuiz-base-maps-lightmaps.pk3
